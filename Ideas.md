@@ -3,6 +3,6 @@ New artboard setting:
 **Transition to artboard**  
 [ To Artboard Selector] [ Delay in Seconds ]
 
-### Smooth transition between pages
+### Fix/improve artboards sorting
 
-### Fix/improve artboard list sorting
+### Open HTML in special window with webpage inside (not in a standalone browser)
