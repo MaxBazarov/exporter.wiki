@@ -1,3 +1,6 @@
+### Compress PNG files
+Integrate with https://pngquant.org cmd-line tool to compress PNG files (3-10x!)
+
 ### Auto transition to other artboard after delay
 New artboard setting:  
 **Transition to artboard**  
